@@ -4,7 +4,7 @@
 #### 어떤 commit은 아무것도 뜨지 않아 잔디가 심어지지 않을 경우.  
 
 <br></br>
-약 10일 간 패턴을 분석해보니 git bash에서 commit한 것들만 verified 되지 않은 것을 확인할 수 있었다.  
+약 10일 간 패턴을 분석해보니 git bash에서 commit한 것들만 verified 되지 않은 것을 확인할 수 있었다. ~~(왜 이제 알았을까)~~  
 
 ![commitCurrent](https://user-images.githubusercontent.com/50273050/65515704-a7456f00-df1a-11e9-8ff5-d92b354ee7a2.JPG)  
 
@@ -20,6 +20,8 @@
 
 \* 이 로컬 저장소에 한해서만 적용하고 싶다면 --global 옵션을 빼면 된다.  
 
+**그동안 commit했으나 반영되지 않은 것들 ~~뻘짓~~ 을 반영하고 싶다면 이메일 주소를 추가하면 된다.**  
+> If the email address used for the commit hasn't been added to your GitHub profile, you must add the email address to your GitHub account. Your contributions graph will be rebuilt automatically when you add the new address.
 
 * **Ref**  
 https://devkyu.tistory.com/872 [천천히, 빠르게. 개발자의 Repository]
