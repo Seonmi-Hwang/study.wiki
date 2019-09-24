@@ -24,5 +24,5 @@
 > If the email address used for the commit hasn't been added to your GitHub profile, you must add the email address to your GitHub account. Your contributions graph will be rebuilt automatically when you add the new address.
 
 * **Ref**  
-https://devkyu.tistory.com/872 [천천히, 빠르게. 개발자의 Repository]
-  
+https://devkyu.tistory.com/872 [천천히, 빠르게. 개발자의 Repository]  
+https://help.github.com/en/articles/why-are-my-contributions-not-showing-up-on-my-profile  
