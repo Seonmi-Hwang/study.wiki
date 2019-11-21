@@ -10,3 +10,7 @@
 시스템 pip를 업그레이드 하지 않고 virtualenv를 사용하고 싶다면 아래의 명령으로 pip3를 복구해야 합니다.*
 
 > sudo python3 -m pip uninstall pip && sudo apt install python3-pip --reinstall
+
+
+### Ref   
+https://devlog.jwgo.kr/2018/05/26/pip3-error-on-ubuntu/
