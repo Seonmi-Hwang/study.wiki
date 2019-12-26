@@ -20,3 +20,7 @@ public boolean onOptionsItemSelected(MenuItem item)
     return super.onOptionsItemSelected(item);
 }
 ```
+
+* **Ref**  
+**Action Bar에 대한 여러가지 사용법을 잘 담아낸 블로그이다.**  
+https://itpangpang.xyz/326
