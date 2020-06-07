@@ -12,3 +12,16 @@
 1. C:\Users\ 아래에 유저 이름 폴더를 클릭하면 나오는 .m2 폴더를 삭제  
 
 2번 방법이 가장 간단함. 2번을 수행하기 전에 이클립스를 먼저 닫을 것!  
+
+<hr>  
+
+### 위 방법으로 해결이 안되는 에러라면?!
+
+#### ! 표시와 jsp 파일에 ERROR 발생 시
+``` The superclass "javax.servlet.http.HttpServlet" was not found on the Java Build Path ```
+
+#### 해결방법  
+Properties > Project Facets > Java > Runtimes > (New..) > Apache Tomcat v9.0 > OK  
+
+#### REF  
+https://simuing.tistory.com/168
