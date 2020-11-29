@@ -16,5 +16,5 @@ Consider the following:
 	If you want an embedded database (H2, HSQL or Derby), please put it on the classpath.
 	If you have database settings to be loaded from a particular profile you may need to activate it (no profiles are currently active).
 ```
-application.properties 파일이 없어서 발생했다. (혹은 설정이 제대로 되어있지 않았을 경우이겠지)
+application.properties 파일이 없거나, 인식이 안됐거나, DB설정이 제대로 되어있지 않았을 경우에 발생
 
